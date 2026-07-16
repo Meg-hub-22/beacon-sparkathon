@@ -8,8 +8,8 @@ under 5 minutes.
 
 ## Live Demo
 
-- **Prototype:** https://Meg-hub-22.github.io/beacon-sparkathon/BEACON-Prototype.html
-- **Deck:** https://Meg-hub-22.github.io/beacon-sparkathon/BEACON-Judge-Deck.html
+- **Prototype:** https://meg-hub-22.github.io/beacon-sparkathon/BEACON-Prototype.html
+- **Deck:** https://meg-hub-22.github.io/beacon-sparkathon/BEACON-Judge-Deck.html
 
 ## What It Does
 
